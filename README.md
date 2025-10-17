@@ -4,6 +4,8 @@ An AI-powered tool that automates code reviews with a focus on readability, stru
 
 Repository: [Harshit-J004/Code_Review_Assistant](https://github.com/Harshit-J004/Code_Review_Assistant)
 
+Deployed: https://code-review-assistant-swart.vercel.app/
+
 ## What it is about (Problem → Solution)
 
 - **Problem**: Manual code reviews are time-consuming and inconsistent. Reviewers frequently miss style, readability, and maintainability issues, and newer developers can feel discouraged by blunt feedback.
